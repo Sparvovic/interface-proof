@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Northstar Tasks</title>
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero">
+        <div>
+          <p class="eyebrow">Operator dashboard</p>
+          <h1>Plan the next useful task with evidence, not guesswork.</h1>
+          <p class="lede">Northstar Tasks turns repo signals, user value, and validation status into a focused execution queue.</p>
+          <div class="actions">
+            <button class="primary">Create task</button>
+            <button class="icon-button" aria-label="Open filters">
+              <span aria-hidden="true">≡</span>
+            </button>
+          </div>
+        </div>
+        <img src="./mock-dashboard.png" alt="Dashboard preview with task score and validation columns" />
+      </section>
+
+      <section class="panel" aria-labelledby="task-heading">
+        <h2 id="task-heading">Ready for review</h2>
+        <form>
+          <label for="task-filter">Filter tasks</label>
+          <input id="task-filter" name="task-filter" type="search" placeholder="Docs, UI, tests" />
+        </form>
+      </section>
+    </main>
+  </body>
+</html>

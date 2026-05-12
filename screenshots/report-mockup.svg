@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">Interface Proof report mockup</title>
+  <desc id="desc">A UI quality report with score, findings, screenshot checklist, and Codex remediation prompt.</desc>
+  <rect width="1200" height="720" fill="#f8f7f1"/>
+  <rect x="70" y="58" width="1060" height="604" rx="20" fill="#ffffff" stroke="#d8d6cc"/>
+  <text x="112" y="124" font-family="Inter, Arial, sans-serif" font-size="35" font-weight="700" fill="#1f2430">Interface Proof Report</text>
+  <text x="112" y="164" font-family="Inter, Arial, sans-serif" font-size="18" fill="#606775">AI-coded frontend quality gate · sample app</text>
+  <rect x="880" y="92" width="170" height="88" rx="16" fill="#174f45"/>
+  <text x="965" y="144" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700" fill="#ffffff">88</text>
+  <text x="965" y="168" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="14" fill="#dff4ec">review-ready</text>
+  <rect x="112" y="224" width="300" height="120" rx="12" fill="#eef6f2"/>
+  <rect x="450" y="224" width="300" height="120" rx="12" fill="#f6f2e8"/>
+  <rect x="788" y="224" width="300" height="120" rx="12" fill="#eef1f6"/>
+  <text x="138" y="268" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#174f45">Accessibility</text>
+  <text x="138" y="302" font-family="Inter, Arial, sans-serif" font-size="15" fill="#31413d">Labels, alt text, heading flow.</text>
+  <text x="476" y="268" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#5f4520">Responsive</text>
+  <text x="476" y="302" font-family="Inter, Arial, sans-serif" font-size="15" fill="#4b4132">Viewport, fluid layout, breakpoints.</text>
+  <text x="814" y="268" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#223f64">Visual polish</text>
+  <text x="814" y="302" font-family="Inter, Arial, sans-serif" font-size="15" fill="#334052">Focus states, copy, palette balance.</text>
+  <text x="112" y="402" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#1f2430">Findings</text>
+  <text x="112" y="446" font-family="Inter, Arial, sans-serif" font-size="17" fill="#3b3d38">WARNING · Large fixed width detected in chart container.</text>
+  <text x="112" y="484" font-family="Inter, Arial, sans-serif" font-size="17" fill="#3b3d38">INFO · Palette is heavily weighted toward one hue family.</text>
+  <text x="112" y="546" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#1f2430">Screenshot checklist</text>
+  <text x="112" y="586" font-family="Inter, Arial, sans-serif" font-size="16" fill="#3b3d38">1440x1000 · 1280x800 · 390x844 · empty/loading/error · keyboard focus</text>
+</svg>

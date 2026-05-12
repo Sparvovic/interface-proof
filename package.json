@@ -1,0 +1,27 @@
+{
+  "name": "interface-proof",
+  "version": "0.1.0",
+  "description": "Local UI quality gate for AI-coded frontends, accessibility basics, responsive readiness, and visual polish.",
+  "type": "module",
+  "bin": {
+    "interface-proof": "./src/cli.mjs"
+  },
+  "scripts": {
+    "demo": "node src/cli.mjs audit examples/sample-app --out validation/sample-app-report.md",
+    "test": "node --test",
+    "validate": "npm test && npm run demo"
+  },
+  "keywords": [
+    "ai-frontend",
+    "ui-quality",
+    "codex",
+    "accessibility",
+    "visual-qa",
+    "developer-tools"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}

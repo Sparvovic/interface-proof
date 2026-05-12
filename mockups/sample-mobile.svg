@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" role="img" aria-labelledby="title desc">
+  <title id="title">Mobile UI mock screenshot</title>
+  <desc id="desc">A mobile mockup for the sample app reviewed by Interface Proof.</desc>
+  <rect width="390" height="844" fill="#f8f7f1"/>
+  <rect x="22" y="28" width="346" height="788" rx="32" fill="#ffffff" stroke="#d8d6cc"/>
+  <text x="46" y="92" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#1d6b5f">OPERATOR DASHBOARD</text>
+  <text x="46" y="152" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="800" fill="#1f2430">Plan the next useful task.</text>
+  <text x="46" y="232" font-family="Inter, Arial, sans-serif" font-size="16" fill="#606775">Evidence-backed execution queue for AI-assisted teams.</text>
+  <rect x="46" y="276" width="132" height="44" rx="10" fill="#174f45"/>
+  <text x="112" y="304" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff">Create task</text>
+  <rect x="46" y="370" width="298" height="190" rx="18" fill="#eef6f2" stroke="#d8d6cc"/>
+  <rect x="70" y="402" width="160" height="14" rx="7" fill="#174f45"/>
+  <rect x="70" y="438" width="240" height="12" rx="6" fill="#9bbab3"/>
+  <rect x="70" y="466" width="210" height="12" rx="6" fill="#9bbab3"/>
+  <rect x="70" y="506" width="88" height="28" rx="8" fill="#ffffff" stroke="#d8d6cc"/>
+  <text x="46" y="632" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#1f2430">Ready for review</text>
+  <rect x="46" y="666" width="298" height="48" rx="10" fill="#ffffff" stroke="#d8d6cc"/>
+</svg>
